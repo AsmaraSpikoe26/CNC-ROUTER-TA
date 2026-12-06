@@ -1,0 +1,7 @@
+https://circuitcellar.com/research-design-hub/projects/controlling-a-cnc-machine-using-an-esp32-and-fluidnc/
+https://www.builder.id/grblhal-evolusi-grbl-controller-cnc-industri/
+https://grblhal.org/docs/calibration/steps/
+https://theworkshoplife.com/articles/how-to-calibrate-cnc-steps-per-millimeter-or-inch
+https://resources.sienci.com/view/cnc-choosing-software/
+Dring, B., dkk. FluidNC (repositori dan wiki). GitHub: https://github.com/bdring/FluidNC
+Menyatakan FluidNC adalah firmware CNC untuk ESP32, generasi lanjutan Grbl_ESP32, dikonfigurasi lewat file YAML dan punya Web UI bawaan.
